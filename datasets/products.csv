@@ -1,0 +1,41 @@
+product_id,product_name,category,unit_price,cost_price,stock_quantity,supplier
+1,ProBook 14 Laptop,Electronics,68500.0,52000.0,28,TechSource India
+2,UltraView 27 Monitor,Electronics,24500.0,17800.0,42,DisplayHub
+3,MechKey Pro Keyboard,Accessories,4800.0,2900.0,85,PeriGear
+4,ErgoGlide Wireless Mouse,Accessories,2200.0,1150.0,110,PeriGear
+5,CloudVault Backup Suite,Software,12000.0,2400.0,250,CloudCore
+6,DataSync Enterprise License,Software,45000.0,8500.0,90,CloudCore
+7,Gigabit Managed Switch 24P,Networking,18500.0,13200.0,7,NetLink Systems
+8,WiFi 6E Mesh Router,Networking,14200.0,9600.0,6,NetLink Systems
+9,ErgoMesh Executive Chair,Office,19500.0,12800.0,19,WorkSpace Co
+10,Standing Desk Dual Motor,Office,32000.0,22400.0,5,WorkSpace Co
+11,USB-C 10-in-1 Dock,Accessories,5600.0,3200.0,64,PeriGear
+12,NoiseCancel Headset Pro,Accessories,8900.0,5400.0,8,AudioCraft
+13,NVMe 2TB Enterprise SSD,Electronics,15800.0,11400.0,35,TechSource India
+14,LaserJet Office Printer,Office,21500.0,15900.0,14,PrintWorks
+15,Analytics BI Connector,Software,18000.0,3500.0,180,CloudCore
+16,Cat6A Shielded Cable 100m,Networking,3400.0,1950.0,4,NetLink Systems
+17,4K Conference Webcam,Electronics,11200.0,7400.0,22,DisplayHub
+18,Smart UPS 1500VA,Electronics,13400.0,9300.0,9,PowerSafe
+19,Desk Acoustic Partition,Office,6200.0,3900.0,31,WorkSpace Co
+20,API Security Gateway,Software,55000.0,11000.0,60,CloudCore
+21,ProBook 14 Laptop v2.1,Electronics,79170.0,53590.0,111,TechSource India
+22,UltraView 27 Monitor v2.2,Electronics,25700.0,16710.0,31,DisplayHub
+23,MechKey Pro Keyboard v2.3,Accessories,3610.0,2510.0,75,PeriGear
+24,ErgoGlide Wireless Mouse v2.4,Accessories,1820.0,1250.0,86,PeriGear
+25,CloudVault Backup Suite v2.0,Software,14160.0,9610.0,49,CloudCore
+26,DataSync Enterprise License v2.1,Software,56810.0,35240.0,56,CloudCore
+27,Gigabit Managed Switch 24P v2.2,Networking,20210.0,11120.0,86,NetLink Systems
+28,WiFi 6E Mesh Router v2.3,Networking,16770.0,10840.0,91,NetLink Systems
+29,ErgoMesh Executive Chair v2.4,Office,20430.0,14050.0,86,WorkSpace Co
+30,Standing Desk Dual Motor v2.0,Office,29340.0,20920.0,96,WorkSpace Co
+31,USB-C 10-in-1 Dock v2.1,Accessories,6580.0,4720.0,36,PeriGear
+32,NoiseCancel Headset Pro v2.2,Accessories,11580.0,7860.0,136,AudioCraft
+33,NVMe 2TB Enterprise SSD v2.3,Electronics,17630.0,10210.0,12,TechSource India
+34,LaserJet Office Printer v2.4,Office,26000.0,16600.0,77,PrintWorks
+35,Analytics BI Connector v2.0,Software,22880.0,13010.0,84,CloudCore
+36,Cat6A Shielded Cable 100m v2.1,Networking,3580.0,2230.0,55,NetLink Systems
+37,4K Conference Webcam v2.2,Electronics,9130.0,5260.0,54,DisplayHub
+38,Smart UPS 1500VA v2.3,Electronics,13940.0,7780.0,117,PowerSafe
+39,Desk Acoustic Partition v2.4,Office,4710.0,2970.0,3,WorkSpace Co
+40,API Security Gateway v3.0,Software,64520.0,44210.0,25,CloudCore

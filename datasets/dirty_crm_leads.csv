@@ -1,0 +1,9 @@
+lead_id,full_name,email,city,age,annual_spend,signup_date
+101,Suresh Menon,suresh.menon@corp.in,Pune,34,42500.0,2025-04-12
+102,Priya Nair,priya.nair@invalid, pune ,29,18200.0,12/05/2025
+103,Amit Kulkarni,amit.k@gmail.com,Mumbai,-4,56000.0,2025-06-01
+103,Amit Kulkarni,amit.k@gmail.com,Mumbai,-4,56000.0,2025-06-01
+104,Neha Joshi,,BENGALURU,41,-1500.0,2025-07-19
+105,Rohan Deshmukh,rohan.d@company.com,Bengaluru,210,920000.0,2025/08/03
+106,Kavya Iyer,kavya.iyer@tech.io,Chennai,31,,2025-09-14
+107,Vikram Rao,vikram@@mail.com,Unknown_City_99,38,31400.0,2025-10-02
